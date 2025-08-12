@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Strings</title>
+    </head>
+
+
+    <body>
+
+        <h1 id="search"</h1>
+        <h1 id="replace"</h1>
+        <h1 id="string"</h1>
+
+            <script>
+
+                var sentence = "I love to watch movies"
+
+                var position  = sentence.search("movies")
+                document.getElementById("search").innerHTML = position
+                
+                var sub = sentence.replace("love", "hate")
+                document.getElementById("replace").innerHTML = sub
+
+                var x = 20
+                var y = 30
+
+                var addition = String(x) + String(y)
+                document.getElementById("string").innerHTML = addition
+            </script>
+    </body>
+</html>
